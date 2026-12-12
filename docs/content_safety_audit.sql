@@ -1,0 +1,21 @@
+CREATE TABLE IF NOT EXISTS content_safety_audit (
+  id BIGINT NOT NULL AUTO_INCREMENT,
+  user_id BIGINT NULL,
+  module VARCHAR(64) NOT NULL,
+  content_ref_type VARCHAR(64) NOT NULL,
+  content_ref_id BIGINT NULL,
+  content_hash CHAR(64) NOT NULL,
+  content_preview VARCHAR(600) NOT NULL,
+  decision VARCHAR(16) NOT NULL,
+  publishable TINYINT(1) NOT NULL,
+  total_score INT NULL,
+  risk_level VARCHAR(16) NOT NULL,
+  blocked_categories_json TEXT NULL,
+  risk_items_json TEXT NULL,
+  audit_json MEDIUMTEXT NULL,
+  audit_status VARCHAR(32) NOT NULL,
+  created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  PRIMARY KEY (id),
+  KEY idx_content_safety_user_created (user_id, created_at),
+  KEY idx_content_safety_module_created (module, created_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;

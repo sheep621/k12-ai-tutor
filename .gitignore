@@ -14,6 +14,7 @@ test-artifacts/
 k12-agent/demo/knowledgeSearch/uploads/
 *.sql
 !k12_ai_tutor_schema.sql
+!docs/*.sql
 
 # ===== 构建产物与依赖 =====
 node_modules/

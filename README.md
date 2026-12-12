@@ -30,7 +30,7 @@
 |---|---|---|
 | 前端 k12-tutor-frontend | Vue3 + Vite + Pinia + Element Plus + ECharts | 5173 |
 | 后端 k12-tutor-backend | Spring Boot 3.2 + MyBatis + MySQL 8 | 8080 |
-| 智能体 k12-agent | Python Flask × 9 + DeepSeek API | 5001~5009 |
+| 智能体 k12-agent | Python Flask × 11 + DeepSeek API | 5000~5010 |
 
 ## 快速开始
 
@@ -47,14 +47,15 @@ cd k12-tutor-frontend && npm install && npm run dev
 # 4. (可选) 启动智能体：cd k12-agent → 复制 .env.example 为 .env 并填入 DEEPSEEK_API_KEY → setup_all.bat → start_all.bat
 ```
 
-浏览器打开 http://localhost:5173 ，演示账号：`xiaoming/xiaohong/zhangsan/lisi`，密码均为 `123456`（分别对应四个学段）。
+浏览器打开 http://localhost:5173 。开发期测试账号为 `xiaoming` / `xiaohong` / `zhangsan` / `lisi`（密码均 `123456`，对应四个学段）；由于公开版本不含演示数据，需自行注册或导入数据后才能登录。
 
 ## 文档
 
 - [详细设计文档](docs/详细设计文档.md)
-- [启动运行操作文档](docs/启动运行操作文档.md)
-- [各模块说明文档](docs/各模块说明文档.md)
 - [API 接口契约](docs/API接口契约.md)
+- [上传资料参与资源规划规则](docs/上传资料参与资源规划规则.md)
+- [数据库导出与 Navicat 执行说明](docs/k12_ai_tutor_数据库导出与Navicat执行说明.md)
+- [整体功能测试报告（2026-08-17）](docs/整体功能测试报告_2026-08-17.md)
 
 
 ## 配置说明

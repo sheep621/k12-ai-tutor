@@ -1,0 +1,601 @@
+﻿/**
+ * 全局主题样式 —— 四学段 CSS 变量主题
+ * body 上挂 theme-stage1..4 类, 全站组件通过 var(--xxx) 取值实现一键换肤
+ * stage1 高饱和明亮卡通 / stage2 蓝绿秩序 / stage3 靛蓝清爽 / stage4 深色知识感
+ */
+
+/* ---------- 基础重置 ---------- */
+* { box-sizing: border-box; }
+html, body, #app { min-height: 100%; margin: 0; padding: 0; }
+html, body { min-height: 100vh; }
+#app { min-height: 100vh; }
+body {
+  font-family: 'PingFang SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif;
+  background: var(--bg-page);
+  color: var(--text-main);
+  font-size: var(--font-base);
+  transition: background 0.4s, color 0.4s;
+}
+a { text-decoration: none; color: inherit; }
+
+/* ---------- stage1: 小学低年级 高饱和明亮 橙黄粉蓝 超大圆角 大字号 ---------- */
+body.theme-stage1 {
+  --primary: #ff8c1a;          /* 活力橙 */
+  --primary-light: #ffd166;    /* 明黄 */
+  --accent: #ff6b9d;           /* 糖果粉 */
+  --accent2: #4dc3ff;          /* 天空蓝 */
+  --success: #6fd649;
+  --bg-page: linear-gradient(160deg, #fff7e0 0%, #ffe9f2 55%, #e3f6ff 100%);
+  --bg-card: #ffffff;
+  --bg-soft: #fff3d6;
+  --text-main: #4a3728;
+  --text-sub: #a08468;
+  --border-color: #ffdca8;
+  --radius: 28px;
+  --radius-sm: 18px;
+  --font-base: 18px;
+  --font-title: 30px;
+  --btn-height: 60px;
+  --shadow: 0 8px 24px rgba(255, 140, 26, 0.22);
+  --chart-colors: #ff8c1a, #ff6b9d, #4dc3ff, #ffd166, #6fd649;
+}
+
+/* ---------- stage2: 小学高年级 蓝绿稳定 圆角适中 保留趣味 ---------- */
+body.theme-stage2 {
+  --primary: #2f9e8f;          /* 湖绿 */
+  --primary-light: #7fd4c1;
+  --accent: #3f8cff;           /* 亮蓝 */
+  --accent2: #ffb74d;
+  --success: #52c41a;
+  --bg-page: linear-gradient(160deg, #eafaf6 0%, #e8f2ff 100%);
+  --bg-card: #ffffff;
+  --bg-soft: #e0f5ef;
+  --text-main: #23423d;
+  --text-sub: #6a8f89;
+  --border-color: #bfe8de;
+  --radius: 18px;
+  --radius-sm: 12px;
+  --font-base: 16px;
+  --font-title: 26px;
+  --btn-height: 52px;
+  --shadow: 0 6px 18px rgba(47, 158, 143, 0.18);
+  --chart-colors: #2f9e8f, #3f8cff, #ffb74d, #7fd4c1, #9c88ff;
+}
+
+/* ---------- stage3: 初中 教室手绘背景 清爽强引导 ---------- */
+body.theme-stage3 {
+  --primary: #52a83d;
+  --primary-light: #92d476;
+  --accent: #52a83d;
+  --accent2: #00b8a9;
+  --success: #52c41a;
+  --bg-page: linear-gradient(160deg, #f7fff8 0%, #e8f8ef 100%);
+  --bg-card: #ffffff;
+  --bg-soft: #eef1f9;
+  --text-main: #2c3550;
+  --text-sub: #8a92ad;
+  --border-color: #dfe4f0;
+  --radius: 12px;
+  --radius-sm: 8px;
+  --font-base: 15px;
+  --font-title: 22px;
+  --btn-height: 42px;
+  --shadow: 0 4px 14px rgba(82, 168, 61, 0.12);
+  --chart-colors: #52a83d, #7bbe58, #00b8a9, #f6a04d, #e66767;
+
+  --el-color-primary: #52a83d;
+  --el-color-primary-light-3: #7bbe58;
+  --el-color-primary-light-5: #9bd77f;
+  --el-color-primary-light-7: #c8edb9;
+  --el-color-primary-light-8: #ddf4d3;
+  --el-color-primary-light-9: #eff9eb;
+  --el-color-primary-dark-2: #438c31;
+
+  /* 初中版 senior 玻璃卡片变量，与高中组件库兼容 */
+  --senior-bg-glass-70: rgba(255, 255, 255, 0.70);
+  --senior-bg-glass-55: rgba(255, 255, 255, 0.55);
+  --senior-bg-glass-card: rgba(255, 255, 255, 0.72);
+  --senior-bg-glass-dark: rgba(240, 243, 250, 0.55);
+  --senior-border-soft: rgba(79, 107, 237, 0.14);
+  --senior-border-glow: rgba(79, 107, 237, 0.32);
+  --senior-text-main: #2c3550;
+  --senior-text-sub: rgba(44, 53, 80, 0.65);
+  --senior-primary: #52a83d;
+  --senior-accent: #52a83d;
+  --senior-success: #52c41a;
+  --senior-danger: #e66767;
+  --senior-gradient-text: linear-gradient(90deg, #52a83d 0%, #72ba55 100%);
+  --senior-gradient-primary: linear-gradient(135deg, #52a83d 0%, #72ba55 100%);
+  --senior-shadow-glow: 0 0 24px rgba(82, 168, 61, 0.18), 0 0 48px rgba(82, 168, 61, 0.06);
+  --senior-shadow-card: 0 2px 12px rgba(82, 168, 61, 0.06);
+  --senior-shadow-soft: 0 2px 10px rgba(82, 168, 61, 0.05);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* 初中共享组件沿用了高中页面结构。以下仅在 stage3 中把原有蓝色操作色统一为绿色，
+   不影响 stage4 高中科技蓝主题。 */
+body.theme-stage3 {
+  --el-color-primary: #00b96b;
+  --el-color-primary-light-3: #52c98a;
+  --el-color-primary-light-5: #8ce0b1;
+  --el-color-primary-light-7: #b9efcc;
+  --el-color-primary-light-8: #d2f5dd;
+  --el-color-primary-light-9: #e9faef;
+  --el-color-primary-dark-2: #00a85a;
+  --senior-primary: #00b96b;
+  --senior-accent: #00b96b;
+  --senior-gradient-text: linear-gradient(90deg, #00b96b 0%, #52a83d 100%);
+  --senior-gradient-primary: linear-gradient(135deg, #00b96b 0%, #52a83d 100%);
+}
+
+body.theme-stage3 :is(.senior-glass, .resources-senior-page, .quiz-senior-page, .learning-path-senior, .resource-detail-page, .agent-chat-panel, .wrong-review-senior) {
+  .el-button--primary,
+  .el-button--success,
+  .el-button--primary.is-plain:hover,
+  .el-button--success.is-plain:hover {
+    color: #fff;
+    border-color: #00b96b;
+    background: #00b96b;
+  }
+
+  .el-button--primary:hover,
+  .el-button--primary:focus,
+  .el-button--success:hover,
+  .el-button--success:focus {
+    color: #fff;
+    border-color: #00a85a;
+    background: #00a85a;
+  }
+
+  :is(.resource-icon, .resource-type, .resource-kind, .resource-stage, .upload-kicker,
+    .plan-tabs button.active, .plan-tabs button.active + *, .plan-tabs i,
+    .plan-empty > .el-icon, .plan-banner > .el-icon, .plan-item-grid article > .el-icon,
+    .collection-switch button.active, .resource-filters > button.active,
+    .practice-scope-tabs button.active, .video-notes li, .animation-progress button.active,
+    .path-summary strong, .node-detail span, .analysis-actions .el-icon,
+    .profile-summary > span, .profile-interests > span, .dimension-title b,
+    .page-kicker, .stat-icon.blue, .wrong-index, .topic-label, .chat-action-icon) {
+    color: #00b96b !important;
+    border-color: #00b96b !important;
+  }
+
+  :is(.resource-stage, .plan-tabs i, .collection-switch button.active,
+    .resource-filters > button.active, .practice-scope-tabs button.active,
+    .animation-progress button.active) {
+    color: #fff !important;
+    background: #00b96b !important;
+  }
+
+  :is(.video-notes li, .plan-banner, .agent-return, .path-score-summary) {
+    border-left-color: #00b96b !important;
+  }
+}
+
+body.theme-stage3 :is(.learning-path-senior, .resources-senior-page, .quiz-senior-page, .resource-detail-page) {
+  .graph-node.doing .graph-node-core {
+    fill: #00b96b;
+    filter: drop-shadow(0 0 12px rgba(0, 185, 107, .48));
+  }
+
+  .graph-node.doing .graph-node-status,
+  .resource-title-row > .el-icon,
+  .book-page-label,
+  .agent-book-item-head,
+  .book-empty-state > .el-icon,
+  .book-status-banner > .el-icon,
+  .book-arrow {
+    color: #00b96b !important;
+  }
+
+  .resource-order-list b {
+    background: #00b96b !important;
+  }
+}
+
+/* 初中学习路径与学习评估页。组件与高中共用，必须以学段主题隔离覆盖。 */
+body.theme-stage3 :is(.path-senior-page, .evaluation-senior-page) {
+  .el-button--primary,
+  .el-button--success {
+    color: #fff !important;
+    border-color: #00b96b !important;
+    background: #00b96b !important;
+  }
+
+  .el-button:hover,
+  .el-button:focus,
+  .el-button--primary:hover,
+  .el-button--success:hover {
+    color: #fff !important;
+    border-color: #00a85a !important;
+    background: #00a85a !important;
+  }
+
+  .el-button--primary :is(span, .el-icon),
+  .el-button--success :is(span, .el-icon) {
+    color: #fff !important;
+    -webkit-text-fill-color: #fff;
+  }
+
+  :is(.path-agent-card .starter-icon, .path-agent-card .starter-logo-row h3,
+    .path-summary strong, .node-detail > div > span,
+    .analysis-actions .el-icon, .profile-summary > span, .profile-interests > span,
+    .dimension-title b) {
+    color: #00b96b !important;
+    -webkit-text-fill-color: #00b96b;
+  }
+
+  .path-agent-card .starter-ring,
+  .analysis-actions button:hover:not(:disabled),
+  .analysis-actions button.active,
+  .wrong-practice-action {
+    border-color: rgba(0, 185, 107, .46) !important;
+  }
+
+  .analysis-actions button:hover:not(:disabled),
+  .analysis-actions button.active {
+    background: rgba(226, 248, 235, .76) !important;
+    box-shadow: 0 7px 16px rgba(0, 185, 107, .12) !important;
+  }
+
+  .wrong-practice-action,
+  .path-score-summary {
+    background: rgba(226, 248, 235, .46) !important;
+  }
+
+  .path-score-summary { border-left-color: #00b96b !important; }
+  .dimension-grid article { border-left-color: rgba(0, 185, 107, .46) !important; background: rgba(232, 249, 238, .46) !important; }
+  .node-detail .el-button :is(span, .el-icon) {
+    color: #fff !important;
+    -webkit-text-fill-color: #fff !important;
+  }
+
+  .agent-chat .agent-starter {
+    border-color: rgba(0, 185, 107, .24) !important;
+  }
+
+  .agent-chat .profile-dimension-item {
+    border-color: rgba(0, 185, 107, .34) !important;
+    background: rgba(232, 249, 238, .54) !important;
+  }
+
+  .agent-chat .profile-dimension-item strong,
+  .agent-chat .profile-template-btn {
+    color: #00b96b !important;
+    border-color: rgba(0, 185, 107, .38) !important;
+  }
+}
+
+body.theme-stage3 :is(.subject-text-frame, .subject-menu-text-frame, .chip-frame, .subject-option-current) {
+  color: #00b96b !important;
+}
+
+body.theme-stage3 .agent-chat :is(.profile-dimension-item strong, .profile-dimension-item span) {
+  color: #00b96b !important;
+  border-color: rgba(0, 185, 107, .28) !important;
+}
+
+/* ---------- stage4: 高中 深色知识感 深蓝石墨+图表色 信息密度高 ---------- */
+body.theme-stage4 {
+  --primary: #5b8def;          /* 图表蓝 */
+  --primary-light: #87bdf2;
+  --accent: #6d80e8;
+  --accent2: #29aeba;
+  --success: #36b36b;
+  --bg-page: linear-gradient(rgba(238, 248, 255, 0.62), rgba(218, 237, 252, 0.72)), url('@/assets/images/stage4-lab-background.png');
+  --bg-card: rgba(255, 255, 255, 0.30);
+  --bg-soft: rgba(232, 244, 255, 0.30);
+  --text-main: #1f3554;
+  --text-sub: #637895;
+  --border-color: rgba(132, 177, 220, 0.48);
+  --radius: 10px;
+  --radius-sm: 6px;
+  --font-base: 14px;
+  --font-title: 20px;
+  --btn-height: 38px;
+  --shadow: 0 8px 24px rgba(64, 122, 180, 0.14);
+  --chart-colors: #3f7fd7, #6d80e8, #29aeba, #f4b35d, #ef7a85;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* stage4 深色下 ElementPlus 卡片/弹窗适配 */
+body.theme-stage4 {
+  .el-card, .el-dialog, .el-drawer { background: var(--bg-card); color: var(--text-main); }
+  .el-card__header { border-color: var(--border-color); }
+  .el-dialog__title, .el-form-item__label { color: var(--text-main); }
+  .el-input__wrapper, .el-textarea__inner { background: var(--bg-soft); }
+  .el-input__inner, .el-textarea__inner { color: var(--text-main); }
+}
+
+/* ---------- 通用工具类 ---------- */
+.k-card {
+  background: var(--bg-card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 20px;
+}
+
+/* 初中页面统一使用轻微不规则的手绘线条卡片。 */
+body.theme-stage3 .k-card,
+body.theme-stage3 .el-card {
+  position: relative;
+  background: rgba(255, 255, 255, 0.54);
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  isolation: isolate;
+}
+
+body.theme-stage3 .k-card::before,
+body.theme-stage3 .el-card::before {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border: 2px solid rgba(82, 196, 26, 0.54);
+  border-radius: 8px 11px 9px 13px / 11px 8px 13px 9px;
+  content: '';
+  pointer-events: none;
+  transform: rotate(0.08deg);
+}
+.k-title { font-size: var(--font-title); font-weight: 700; }
+.k-sub { color: var(--text-sub); }
+
+/* 大按钮(低学段) */
+.k-big-btn {
+  height: var(--btn-height);
+  border-radius: var(--radius-sm);
+  font-size: calc(var(--font-base) + 2px);
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+  background: var(--primary);
+  padding: 0 28px;
+  box-shadow: var(--shadow);
+  transition: transform 0.15s;
+}
+.k-big-btn:hover { transform: scale(1.05); }
+.k-big-btn:active { transform: scale(0.96); }
+
+/* ---------- 通用动画 ---------- */
+/* 弹跳动画(stage1 卡通感) */
+@keyframes k-bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+.k-bounce { animation: k-bounce 1.6s ease-in-out infinite; }
+
+/* 发光动画(闯关地图 doing 节点) */
+@keyframes k-glow {
+  0%, 100% { box-shadow: 0 0 8px 2px var(--primary-light); }
+  50% { box-shadow: 0 0 26px 10px var(--primary-light); }
+}
+.k-glow { animation: k-glow 1.5s ease-in-out infinite; }
+
+/* 撒花 emoji 雨(答题庆祝) */
+@keyframes k-confetti-fall {
+  0% { transform: translateY(-8vh) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(105vh) rotate(720deg); opacity: 0.6; }
+}
+.k-confetti {
+  position: fixed;
+  top: 0;
+  font-size: 30px;
+  pointer-events: none;
+  z-index: 9999;
+  animation: k-confetti-fall linear forwards;
+}
+
+/* 呼吸缩放(语音按钮录音中) */
+@keyframes k-pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.12); }
+}
+.k-pulse { animation: k-pulse 1s ease-in-out infinite; }
+
+/* ---------- stage4 高中科技玻璃风变量和通用类 ---------- */
+body.theme-stage4 {
+  --senior-bg-glass-70: rgba(248, 252, 255, 0.30);
+  --senior-bg-glass-55: rgba(248, 252, 255, 0.30);
+  --senior-bg-glass-card: rgba(255, 255, 255, 0.30);
+  --senior-bg-glass-dark: rgba(15, 28, 63, 0.30);
+  --senior-border-soft: rgba(80, 125, 180, 0.18);
+  --senior-border-glow: rgba(0, 174, 255, 0.30);
+  --senior-text-main: #17324d;
+  --senior-text-sub: rgba(23, 50, 77, 0.68);
+  --senior-primary: #1689ff;
+  --senior-accent: #4f46e5;
+  --senior-success: #12b981;
+  --senior-danger: #ef4444;
+  --senior-gradient-text: linear-gradient(90deg, #1689ff 0%, #4f46e5 100%);
+  --senior-gradient-primary: linear-gradient(135deg, #1689ff 0%, #4f46e5 100%);
+  --senior-shadow-glow: 0 0 28px rgba(0, 174, 255, 0.24), 0 0 56px rgba(0, 174, 255, 0.08);
+  --senior-shadow-card: none;
+}
+
+.senior-glass {
+  background: var(--senior-bg-glass-card);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--senior-border-soft);
+  border-radius: 14px;
+  box-shadow: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.25s ease;
+}
+
+.senior-glass-hover:hover {
+  transform: translateY(-2px);
+  border-color: var(--senior-border-glow);
+  box-shadow: var(--senior-shadow-glow);
+}
+
+/* 初中阶段：senior-glass 切换为手绘绿框风格 */
+body.theme-stage3 .senior-glass {
+  background: rgba(255, 255, 255, 0.30);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  position: relative;
+  isolation: isolate;
+}
+
+body.theme-stage3 .senior-glass::before {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border: 2px solid rgba(82, 196, 26, 0.54);
+  border-radius: 8px 11px 9px 13px / 11px 8px 13px 9px;
+  content: '';
+  pointer-events: none;
+  transform: rotate(-0.08deg);
+}
+
+body.theme-stage3 .senior-glass-hover:hover {
+  border-color: rgba(82, 196, 26, 0.70);
+  box-shadow: 0 4px 0 rgba(82, 196, 26, 0.12), 0 8px 20px rgba(82, 196, 26, 0.08);
+}
+
+/* 初中路径、资源、辅导与评估页中的页面专用卡片。 */
+body.theme-stage3 :is(
+  .path-summary > div,
+  .node-detail,
+  .upload-workbench,
+  .plan-workbench,
+  .plan-details > div,
+  .plan-item-grid article,
+  .generation-trace,
+  .learning-resource,
+  .subject-card:not(.junior-header-subject-card),
+  .mode-card,
+  .quick-card,
+  .profile-summary,
+  .profile-interests,
+  .dimension-section,
+  .dimension-grid article,
+  .analysis-actions button,
+  .wrong-practice-action,
+  .path-score-summary
+) {
+  border: 1.8px solid rgba(82, 196, 26, 0.54) !important;
+  border-radius: 8px 11px 9px 13px / 11px 8px 13px 9px !important;
+  box-shadow: 0 2px 0 rgba(82, 196, 26, 0.08) !important;
+}
+
+body.theme-stage3 :is(
+  .path-summary > div,
+  .node-detail,
+  .upload-workbench,
+  .plan-workbench,
+  .plan-details > div,
+  .plan-item-grid article,
+  .generation-trace,
+  .learning-resource,
+  .subject-card:not(.junior-header-subject-card),
+  .mode-card,
+  .quick-card,
+  .profile-summary,
+  .profile-interests,
+  .dimension-section,
+  .dimension-grid article,
+  .analysis-actions button,
+  .wrong-practice-action,
+  .path-score-summary
+):hover {
+  border-color: rgba(82, 196, 26, 0.72) !important;
+}
+
+.senior-panel-title {
+  color: var(--senior-text-main);
+  font-weight: 800;
+  letter-spacing: 0;
+}
+
+.senior-muted {
+  color: var(--senior-text-sub);
+}
+
+.senior-gradient-text {
+  background: var(--senior-gradient-text);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* 高中：细窄的蓝色科技感滚动条，与实验室背景和文字边框呼应。 */
+body.theme-stage4 {
+  scrollbar-color: rgba(22, 137, 255, .62) rgba(191, 225, 249, .18);
+  scrollbar-width: thin;
+
+  * {
+    scrollbar-color: rgba(22, 137, 255, .62) rgba(191, 225, 249, .18);
+    scrollbar-width: thin;
+  }
+
+  ::-webkit-scrollbar { width: 9px; height: 9px; }
+  ::-webkit-scrollbar-track { background: rgba(191, 225, 249, .18); border-radius: 999px; }
+  ::-webkit-scrollbar-thumb {
+    border: 2px solid transparent;
+    border-radius: 999px;
+    background: linear-gradient(180deg, rgba(91, 141, 239, .88), rgba(22, 137, 255, .58));
+    background-clip: padding-box;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .42);
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, rgba(22, 137, 255, .98), rgba(79, 70, 229, .7));
+    background-clip: padding-box;
+  }
+  ::-webkit-scrollbar-corner { background: transparent; }
+}
+
+/* 初中：柔和绿色和轻微不规则圆角，贴合手绘线条与幕布页面。 */
+body.theme-stage3 {
+  scrollbar-color: rgba(82, 168, 61, .68) rgba(222, 243, 222, .34);
+  scrollbar-width: thin;
+
+  * {
+    scrollbar-color: rgba(82, 168, 61, .68) rgba(222, 243, 222, .34);
+    scrollbar-width: thin;
+  }
+
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-track {
+    border: 1px solid rgba(82, 168, 61, .16);
+    border-radius: 11px 8px 12px 9px;
+    background: rgba(222, 243, 222, .34);
+  }
+  ::-webkit-scrollbar-thumb {
+    border: 2px solid rgba(255, 255, 255, .45);
+    border-radius: 12px 8px 10px 9px;
+    background: linear-gradient(180deg, rgba(123, 190, 88, .88), rgba(82, 168, 61, .62));
+    box-shadow: 0 1px 2px rgba(59, 126, 50, .16);
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, rgba(82, 168, 61, .96), rgba(55, 138, 51, .75));
+  }
+  ::-webkit-scrollbar-corner { background: transparent; }
+}
+
+/* ---------- markdown 正文样式 ---------- */
+.md-body {
+  line-height: 1.75;
+  word-break: break-word;
+  h1, h2, h3 { margin: 0.8em 0 0.4em; }
+  p { margin: 0.5em 0; }
+  code { background: var(--bg-soft); padding: 2px 6px; border-radius: 4px; font-family: Consolas, monospace; }
+  pre {
+    background: #1e1e2e; color: #eee; padding: 14px; border-radius: var(--radius-sm);
+    overflow-x: auto;
+    code { background: transparent; color: inherit; padding: 0; }
+  }
+  ul, ol { padding-left: 1.5em; }
+  blockquote { border-left: 4px solid var(--primary); margin: 0.6em 0; padding: 4px 12px; background: var(--bg-soft); }
+  table { border-collapse: collapse; }
+  th, td { border: 1px solid var(--border-color); padding: 6px 10px; }
+}

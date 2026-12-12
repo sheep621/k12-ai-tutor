@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 1152">
+  <defs>
+    <linearGradient id="aiBg" x1="0" y1="0" x2="2000" y2="1152" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4FFF5"/>
+      <stop offset="0.52" stop-color="#EAF9EF"/>
+      <stop offset="1" stop-color="#E0F5E8"/>
+    </linearGradient>
+    <radialGradient id="aiGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1000 548) rotate(90) scale(520 900)">
+      <stop stop-color="#FFFFFF" stop-opacity=".68"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="paper">
+      <feTurbulence type="fractalNoise" baseFrequency=".76" numOctaves="3" seed="19"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 .034"/></feComponentTransfer>
+    </filter>
+    <filter id="rough">
+      <feTurbulence type="turbulence" baseFrequency=".025" numOctaves="2" seed="7" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.35" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <style>
+      .main{fill:none;stroke:#47AF69;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;opacity:.72}
+      .soft{fill:none;stroke:#47AF69;stroke-width:2.7;stroke-linecap:round;stroke-linejoin:round;opacity:.42}
+      .fine{fill:none;stroke:#47AF69;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;opacity:.28}
+      .warm{fill:none;stroke:#E6AA4D;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;opacity:.35}
+      .blue{fill:none;stroke:#65A5C8;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;opacity:.3}
+      .fill{fill:#B8E8C5;opacity:.2}
+      .dot{fill:#47AF69;opacity:.5}
+      .code{fill:#3D9C5D;opacity:.55;font-family:Consolas,'Courier New',monospace;font-weight:700}
+    </style>
+  </defs>
+
+  <rect width="2000" height="1152" fill="url(#aiBg)"/>
+  <rect width="2000" height="1152" fill="url(#aiGlow)"/>
+  <rect width="2000" height="1152" filter="url(#paper)" opacity=".26"/>
+
+  <!-- Neural network: perception and learning -->
+  <g transform="translate(76 92)" filter="url(#rough)">
+    <path class="soft" d="M72 82L210 36 346 106 474 54M72 82l116 132 158-108 132 138M188 214l-64 122 210 30 144-122M334 366l-96 104 218 24"/>
+    <circle class="fill" cx="72" cy="82" r="18"/><circle class="main" cx="72" cy="82" r="18"/>
+    <circle class="fill" cx="210" cy="36" r="14"/><circle class="main" cx="210" cy="36" r="14"/>
+    <circle class="fill" cx="346" cy="106" r="20"/><circle class="main" cx="346" cy="106" r="20"/>
+    <circle class="fill" cx="474" cy="54" r="12"/><circle class="main" cx="474" cy="54" r="12"/>
+    <circle class="fill" cx="188" cy="214" r="16"/><circle class="main" cx="188" cy="214" r="16"/>
+    <circle class="fill" cx="478" cy="244" r="18"/><circle class="main" cx="478" cy="244" r="18"/>
+    <circle class="fill" cx="124" cy="336" r="12"/><circle class="main" cx="124" cy="336" r="12"/>
+    <circle class="fill" cx="334" cy="366" r="17"/><circle class="main" cx="334" cy="366" r="17"/>
+    <circle class="fill" cx="238" cy="470" r="13"/><circle class="main" cx="238" cy="470" r="13"/>
+    <circle class="fill" cx="456" cy="494" r="19"/><circle class="main" cx="456" cy="494" r="19"/>
+  </g>
+
+  <!-- Brain with AI chip -->
+  <g transform="translate(1492 74) rotate(3 180 170)" filter="url(#rough)">
+    <path class="fill" d="M93 253C24 224 28 142 79 119 69 56 153 27 190 72c38-51 127-18 118 49 58 17 65 104 8 134-39 21-184 18-223-2z"/>
+    <path class="main" d="M93 253C24 224 28 142 79 119 69 56 153 27 190 72c38-51 127-18 118 49 58 17 65 104 8 134-39 21-184 18-223-2z"/>
+    <path class="soft" d="M99 118c35-18 66 2 71 30m83-60c-30 9-43 34-37 63M73 187c28-12 56 3 62 29m144-40c27 3 43 20 42 42"/>
+    <rect class="fill" x="151" y="134" width="91" height="86" rx="13"/><rect class="main" x="151" y="134" width="91" height="86" rx="13"/>
+    <path class="soft" d="M170 113v21m27-21v21m27-21v21m-54 86v22m27-22v22m27-22v22m-94-88h21m-21 25h21m-21 25h21m91-50h22m-22 25h22m-22 25h22"/>
+    <text class="code" x="177" y="188" font-size="33">AI</text>
+  </g>
+
+  <!-- Dialogue assistant and speech waveform -->
+  <g transform="translate(1506 420)" filter="url(#rough)">
+    <path class="main" d="M35 24h346c20 0 36 16 36 36v139c0 20-16 36-36 36H173l-78 58 21-58H35c-20 0-36-16-36-36V60C-1 40 15 24 35 24z"/>
+    <path class="soft" d="M58 133h28l18-52 28 108 30-128 28 111 29-72 26 66 23-44h98"/>
+    <circle class="dot" cx="59" cy="78" r="6"/><circle class="dot" cx="82" cy="78" r="6"/><circle class="dot" cx="105" cy="78" r="6"/>
+  </g>
+
+  <!-- Input-to-output AI flow, kept light through the central area -->
+  <g transform="translate(530 102)" filter="url(#rough)">
+    <rect class="fine" x="0" y="0" width="148" height="56" rx="18"/><text class="code" x="31" y="37" font-size="25">INPUT</text>
+    <path class="fine" d="M158 28h76m-18-15 18 15-18 15"/>
+    <rect class="fine" x="244" y="0" width="168" height="56" rx="18"/><text class="code" x="270" y="37" font-size="25">LEARN</text>
+    <path class="fine" d="M422 28h76m-18-15 18 15-18 15"/>
+    <rect class="fine" x="508" y="0" width="176" height="56" rx="18"/><text class="code" x="530" y="37" font-size="25">DECIDE</text>
+    <path class="fine" d="M694 28h76m-18-15 18 15-18 15"/>
+    <rect class="fine" x="780" y="0" width="164" height="56" rx="18"/><text class="code" x="802" y="37" font-size="25">OUTPUT</text>
+  </g>
+
+  <!-- Sensors: camera and microphone -->
+  <g transform="translate(92 664)" filter="url(#rough)">
+    <path class="fill" d="M12 72h276v172H12z"/><rect class="main" x="12" y="72" width="276" height="172" rx="18"/>
+    <path class="main" d="M82 72l29-46h82l29 46"/><circle class="main" cx="150" cy="158" r="52"/><circle class="soft" cx="150" cy="158" r="29"/>
+    <path class="warm" d="M322 89v101c0 37 30 67 67 67s67-30 67-67V89"/>
+    <rect class="main" x="352" y="45" width="74" height="153" rx="37"/><path class="soft" d="M389 257v55m-50 0h100"/>
+    <path class="fine" d="M320 334c42-21 86-21 132 0m-112 27c29-13 59-13 90 0"/>
+  </g>
+
+  <!-- Robot arm and smart car -->
+  <g transform="translate(555 790)" filter="url(#rough)">
+    <path class="main" d="M17 231h280M67 231v-64h164v64M112 167v-58l72-52 50 35"/>
+    <circle class="fill" cx="112" cy="109" r="22"/><circle class="main" cx="112" cy="109" r="22"/>
+    <circle class="fill" cx="184" cy="57" r="20"/><circle class="main" cx="184" cy="57" r="20"/>
+    <path class="main" d="M234 92l54-31m-54 31 44 42m10-73 18-31m-18 31 36 9m-46 64 28 26m-28-26 8 40"/>
+    <g transform="translate(374 68)">
+      <path class="fill" d="M9 99h305l-39-67H87L44 99z"/><path class="main" d="M9 99h305l-39-67H87L44 99zM9 99v74h305V99"/>
+      <circle class="main" cx="76" cy="173" r="29"/><circle class="main" cx="250" cy="173" r="29"/>
+      <path class="soft" d="M116 62h119M162 32V2m-27 0h54"/>
+    </g>
+  </g>
+
+  <!-- Drone and connected-world symbols -->
+  <g transform="translate(1438 786)" filter="url(#rough)">
+    <path class="main" d="M112 93h187l-38 75H150zM205 93V53m-93 40L56 45m243 48 56-48"/>
+    <ellipse class="soft" cx="48" cy="38" rx="47" ry="14"/><ellipse class="soft" cx="363" cy="38" rx="47" ry="14"/>
+    <path class="main" d="M175 168v62h60v-62"/><circle class="soft" cx="205" cy="199" r="12"/>
+    <path class="blue" d="M73 282c70-49 175-48 268 0m-225 38c42-28 103-28 157 0m-116 38c20-12 47-12 72 0"/>
+  </g>
+
+  <!-- Small code and data accents around the perimeter -->
+  <g class="code" font-size="31">
+    <text x="64" y="620">data → pattern</text>
+    <text x="662" y="1110">model.predict()</text>
+    <text x="1260" y="1080">if confidence &gt; 0.8:</text>
+    <text x="1630" y="720">0101 · 1100 · 1010</text>
+  </g>
+  <g class="fine">
+    <path d="M38 540h126m-20-17 20 17-20 17M1840 364h120m-20-17 20 17-20 17"/>
+    <path d="M528 714c122-62 230-64 326-6M1140 748c104-58 204-57 301 3" stroke-dasharray="7 15"/>
+  </g>
+  <g>
+    <circle class="dot" cx="620" cy="334" r="6"/><circle class="dot" cx="734" cy="486" r="5"/><circle class="dot" cx="872" cy="340" r="7"/>
+    <circle class="dot" cx="1124" cy="397" r="5"/><circle class="dot" cx="1268" cy="526" r="7"/><circle class="dot" cx="1396" cy="340" r="5"/>
+    <circle class="dot" cx="920" cy="714" r="5"/><circle class="dot" cx="1065" cy="822" r="6"/><circle class="dot" cx="1218" cy="686" r="5"/>
+  </g>
+</svg>

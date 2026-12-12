@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 960">
+  <g fill="none" stroke="#75ac8a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M130 182c0-55 41-97 92-97s92 42 92 97v152H130zM157 182h130M171 337l-28 72M273 337l28 72M177 235h90"/>
+    <path d="M485 280c42-89 147-91 198-5l60 21-45 23-28 64-74-14-60 14-30-64-45-23zM527 314h43l18-34 31 34h43M561 383l-29 61M651 383l31 61M489 444h52M634 444h52"/>
+    <path d="M937 166c77-57 185-24 211 70l-18 113H901l-21-113c8-27 27-51 57-70zM953 209c35-26 93-26 128 0M953 257h24M1057 257h24M993 301h48"/>
+    <circle cx="1328" cy="243" r="94"/><circle cx="1328" cy="243" r="20"/><path d="M1234 243h188M1328 149v188"/>
+    <path d="M190 746h244l-21-139H211zM239 607v-72M363 607v-72M183 746l-42 70M441 746l42 70"/>
+    <path d="M800 790h260M840 790V650h180v140M875 650l55-76 55 76M966 650l54-76 55 76"/>
+    <path d="M1225 752c77-132 174-132 255 0h-255zM1270 752V600M1270 600l119 75-119 2M1390 675v77"/>
+  </g>
+  <g fill="#75ac8a" font-family="STKaiti, KaiTi, serif" font-weight="700">
+    <text x="126" y="475" font-size="46">何尊</text><text x="500" y="492" font-size="46">铜车马</text>
+    <text x="900" y="408" font-size="46">狮身人面像</text><text x="1272" y="382" font-size="46">铜钱</text>
+    <text x="232" y="891" font-size="46">鼎</text><text x="892" y="890" font-size="46">古代城池</text><text x="1260" y="866" font-size="46">远洋帆船</text>
+  </g>
+</svg>

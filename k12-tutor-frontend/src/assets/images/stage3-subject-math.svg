@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 960">
+  <g fill="none" stroke="#75ac8a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 180h360M280 50v300m-12-18 12 18 12-18M442 168l18 12-18 12"/>
+    <path d="M122 288c66-132 126-137 178-16s111 116 146-18"/>
+    <path d="M970 105c35 0 45 29 45 69s10 69 45 69M1080 105c-35 0-45 29-45 69s-10 69-45 69"/>
+    <path d="M1002 418l180-235 165 235zM1103 418v-49h49"/>
+    <path d="M146 685l172-200 201 200zM318 485v200M146 685h373"/>
+    <path d="M1100 690c-56-95-48-188 26-242 72 54 81 147 24 242zM1127 469v214M1038 582h177"/>
+    <circle cx="712" cy="683" r="96"/><path d="M616 683h192M712 587v192"/>
+    <path d="M1300 720c50-86 104-86 156 0"/><path d="M1300 760c50-86 104-86 156 0"/>
+  </g>
+  <g fill="#75ac8a" font-family="Arial, sans-serif" font-weight="700">
+    <text x="80" y="108" font-size="38">y</text><text x="430" y="214" font-size="38">x</text>
+    <text x="1060" y="88" font-size="58">&#123; x | x ≥ 0 &#125;</text>
+    <text x="220" y="760" font-size="46">a² + b² = c²</text>
+    <text x="930" y="392" font-size="48">△ABC ≌ △DEF</text>
+    <text x="640" y="830" font-size="54">y = ax² + bx + c</text>
+    <text x="1220" y="665" font-size="44">∽</text>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+{
+  "name": "k12-tutor-frontend",
+  "version": "1.0.0",
+  "description": "多模态K12人工智能通识课教学助手 - 前端项目",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --minify=false",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.1",
+    "@vue-office/pptx": "1.0.1",
+    "axios": "^1.6.7",
+    "echarts": "^5.5.0",
+    "element-plus": "^2.6.1",
+    "highlight.js": "^11.9.0",
+    "markdown-it": "^14.1.0",
+    "pinia": "^2.1.7",
+    "pinyin-pro": "^3.28.2",
+    "vue": "^3.4.21",
+    "vue-router": "^4.3.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.4",
+    "sass": "^1.71.1",
+    "vite": "^5.1.6"
+  }
+}

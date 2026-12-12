@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 960">
+  <g fill="none" stroke="#75ac8a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="102" y="122" width="292" height="185" rx="10"/><path d="M248 307v54M173 361h150M126 153h244v123H126z"/>
+    <rect x="1150" y="100" width="188" height="188" rx="18"/><path d="M1195 56v44M1244 56v44M1292 56v44M1195 288v44M1244 288v44M1292 288v44M1106 145h44M1106 194h44M1106 242h44M1338 145h44M1338 194h44M1338 242h44"/>
+    <path d="M564 160l-85 93 85 93M754 160l85 93-85 93M620 382l60-258"/>
+    <path d="M188 646h316v122H188zM228 646v122M464 646v122M252 682h42M327 682h42M402 682h42"/>
+    <path d="M910 698c0-72 55-116 122-116s122 44 122 116-55 116-122 116-122-44-122-116zM946 698h172M1032 582v232"/>
+    <path d="M1290 652h201v133h-201zM1318 698h145M1352 743h78"/>
+  </g>
+  <g fill="#75ac8a" font-family="Consolas, 'Courier New', monospace" font-weight="700">
+    <text x="96" y="455" font-size="54" transform="rotate(-8 96 455)">01001001 01000001</text>
+    <text x="948" y="430" font-size="50" transform="rotate(8 948 430)">if (learn) &#123; create(); &#125;</text>
+    <text x="525" y="532" font-size="78">&lt; / &gt;</text>
+    <text x="176" y="880" font-size="50">INPUT  →  PROCESS  →  OUTPUT</text>
+    <text x="1180" y="866" font-size="46">AI · DATA · CODE</text>
+  </g>
+</svg>

@@ -1,0 +1,129 @@
+A∩B=A⇔A⊆B
+A∪B=A⇔B⊆A
+A⇒B⇔A⊆B
+A⇔B⇔A=B
+n (A∪B)=n (A)+n (B)-n (A∩B)
+a+b≥2√(ab)
+a+b≤-2√(ab)
+a+b≥2√(ab)
+b/a + a/b ≥2 (ab>0)
+b/a + a/b ≤-2 (ab<0)
+a+b≥2√p
+ab≤(a+b)^2/4=k^2/4
+2/(1/a + 1/b) ≤√(ab) ≤(a+b)/2 ≤√((a^2+b^2)/2)
+{a>0,Δ<0}
+{a<0,Δ≤0}
+∀x∈I,a>f (x)⇒a>f (x) max
+∀x∈I,a≤f (x)⇒a≤f (x) min
+∃x∈I,a>f (x)⇒a>f (x) min
+∃x∈I,a>f (x)⇒a>f (x) min
+h (x)=f (x)-g (x)>0⇔h (x) min>0
+h (x)=f (x)-g (x)≤0⇔h (x) min≤0
+∀x1、x2∈D,f (x1)<g (x2)⇔x∈D,f (x) max<g (x) min
+∃x1、x2∈D,f (x1)>g (x2)⇔x∈D,f (x) max>g (x) min
+d=√((x-a)^2+(y-b)^2)
+k=(y-b)/(x-a)
+z=ax+by
+p⇒q,p⇏q
+p⇏q,q⇏p
+p⇒q,q⇒p
+¬P:∃x0∈M,¬p (x0)
+¬P:∀x∈M,¬p (x)
+z̄=a-bi
+z×z̄=a^2+b^2
+|z|=|a+bi|=√(a^2+b^2)
+z1/z2=(z1・z̄2)/(z2・z̄2)
+√2≈1.414
+√3≈1.732
+√5≈2.236
+π≈3.142
+e≈2.718
+e^2≈7.389
+ln3≈1.0986
+ln2≈0.693
+a^(m/n)=n√a^m
+a^x=N⇔x=logaN
+a^logaN=N
+loga (MN)=logaM+logaN
+loga (M/N)=logaM-logaN
+logaM^n=nlogaM
+loga a^n=n
+loga a=1
+loga1=0
+loga b^n=(n/m) loga b
+loga b=logc b/logc a
+loga b=1/logb a
+loga b・logb c・logc a=1
+|a||b|≥|a·b|
+√(x1²+y1²)√(x2²+y2²)≥|x1x2+y1y2|
+(1+x)^n≥x^n+nx;n≥1
+(1+x)^n≤1+nx;0≤n≤1
+a≥f(x)⇔a≥f(x)max
+a<f(x)⇔a<f(x)min
+h(x)=f(x)-g(x)⇔h(x)>0
+f(x)min>g(x)max
+an=a1+(n-1)d=kn+b
+1/(n(n+1))=1/n - 1/(n+1)
+Tn=1 - 1/(n+1)=n/(n+1)
+1/(n*(n+2))=1/2*(1/n - 1/(n+2))
+Tn=1/2*(1+1/2 - 1/(n+1) - 1/(n+2))=(3n²+5n)/(4*(n+1)(n+2))
+1/(an+1an)=1/d*(1/an - 1/an+1)
+Tn=1/d*(1/a1 - 1/an+1)
+1/((2n+1)(2n-1))=1/2(1/(2n-1) - 1/(2n+1))
+Tn=1/2*(1 - 1/(2n+1))
+Sn=(1+1/2)+(3+1/4)+(5+1/6)+⋯+[(2n-1)+1/2^n]=(1+3+⋯+2n-1)+(1/2+1/4+⋯+1/2^n)
+Tn=a1b1/(1-q)+dp(b1-bn)/(1-q)^2 - anbnq/(1-q)
+1²+2²+3²+⋯+n²=n*(n+1)(2n+1)/6
+1³+2³+3³+⋯+n³=n²*(n+1)²/4
+Sn=f(an)⇒{Sn=f(an);Sn+1=f(an+1)}⇒an+1=f(an+1)-f(an)
+an=f(Sn)⇒an+1=Sn+1-Sn⇒Sn+1-Sn=f(Sn)
+sinα=y/r
+cosα=x/r
+tanα=y/x
+r=√(x²+y²)
+sin(α±β)=sinαcosβ±cosαsinβ
+cos(α±β)=cosαcosβ∓sinαsinβ
+tan(α±β)=(tanα±tanβ)/(1∓tanαtanβ)
+sin2α=2sinαcosα
+cos2α=cos²α-sin²α=1-2sin²α=2cos²α-1
+tan2α=2tanα/(1-tan²α)
+sin²α+cos²α=1
+(sinα±cosα)²=1±sin2α
+sinαcosα=sin2α/2
+sin²α=(1-cos2α)/2
+cos²α=(1+cos2α)/2
+(sinα+2cosα)/(3sinα-cosα)=(tanα+2)/(3tanα-1)
+sinαcosα=sinαcosα/(sin²α+cos²α)=tanα/(tan²α+1)
+asinwx+bcoswx=√(a²+b²)sin (wx±φ)
+tanφ=b/a,a,b>0
+sinA=sinB⇒A=B
+sinA=cosB⇔A+B=π/2
+cosA=cosB⇔A=B
+sin2A=sin2B⇔2A=2B
+sin2A=sin2B⇔2A+2B=π
+a∥b⇔b=λa
+a∥b⇔x1y2-x2y1=0
+a⊥b⇔a·b=0
+a⊥b⇔x1x2+y1y2=0
+a·b=|a||b|cosθ
+a·b=x1x2+y1y2
+|a+2b|=√((a+2b)²)
+|a|=√(x1²+y1²)
+cosθ=(a·b)/(|a|·|b|)
+cosθ=(x1x2+y1y2)/(√(x1²+y1²)·√(x2²+y2²))
+e=a/|a|
+e=(x1/√(x1²+y1²),y1/√(x1²+y1²))
+PA=xPB+yPC(x+y=1)
+m⃗=((y1z1,y2z2),-(x1z1,x2z2),(x1y1,x2y2))
+|a b;c d|=ad-bc
+cosθ=|a・b|/(|a|・|b|)
+sinθ=|a・m⃗|/(|a|・|m⃗|)
+sinθ=h/a
+cosθ=±|n1・n2|/(|n1|・|n2|)
+hx=|m⃗・AB|/|m⃗|
+hx=Sh1/S2
+AP⃗=tAB⃗(t∈[0,1])
+AP⃗=tAB⃗(t∈R)
+2R=√(a²+b²+c²)
+{R²=r²+(h/2)²;2r=a/sinA}
+{R²=r²+(h-R)²;2r=a/sinA}

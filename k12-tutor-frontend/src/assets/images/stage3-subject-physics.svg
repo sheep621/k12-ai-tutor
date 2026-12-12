@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 960">
+  <g fill="none" stroke="#75ac8a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M110 190h115v-45h70v90h96v-90h68v90h123v-45h115M110 190v112M225 190v112M295 190v112M391 190v112M459 190v112M582 190v112"/>
+    <path d="M105 306h490"/>
+    <path d="M910 220h395M1107 172v198M1010 320h195M1107 172l-69 149M1107 172l70 149"/>
+    <path d="M945 450h105l-27 72h-51zM885 574h272M954 574l83-52 83 52"/>
+    <circle cx="1330" cy="497" r="75"/><circle cx="1330" cy="497" r="28"/><path d="M1330 360v275M1193 497h275M1233 400l195 195M1428 400l-195 195"/>
+    <path d="M157 790h395M338 790l42-131 42 131M245 753h180M188 790l-46-50M523 790l46-50"/>
+    <path d="M888 750c0-108 77-162 155-162s155 54 155 162M926 750c0-81 48-121 117-121s117 40 117 121"/>
+    <path d="M1044 574v-54M1025 540l19-20 19 20"/>
+  </g>
+  <g fill="#75ac8a" font-family="Arial, sans-serif" font-weight="700">
+    <text x="132" y="115" font-size="44">电 路</text><text x="938" y="146" font-size="44">杠 杆</text>
+    <text x="914" y="414" font-size="44">滑 轮</text><text x="1245" y="390" font-size="44">磁 场</text>
+    <text x="192" y="868" font-size="48">F₁ × L₁ = F₂ × L₂</text><text x="884" y="862" font-size="48">p = F / S</text>
+  </g>
+</svg>

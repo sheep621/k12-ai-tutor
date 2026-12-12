@@ -1,0 +1,150 @@
+# =====================================================================
+# K12 全学科 AI 陪学助手 - 后端配置文件
+# =====================================================================
+# 统一使用 UTF-8 编码，支持中文注释。
+# 端口 8080，前端 (5173) 通过 /api 代理访问。
+# =====================================================================
+
+# ---------------------------------------------------------------------
+# 应用基础配置
+# ---------------------------------------------------------------------
+spring:
+  application:
+    name: k12-tutor-backend
+
+  # 对话流式响应允许等待知识库、模型与内容审核完成。
+  mvc:
+    async:
+      request-timeout: 600000
+
+  # JSON 序列化配置（Jackson）
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss      # 日期统一格式
+    time-zone: GMT+8                       # 北京时间
+    default-property-inclusion: always     # 保留 null 字段，前端好判断
+
+  # 文件上传大小限制
+  servlet:
+    multipart:
+      max-file-size: 100MB
+      max-request-size: 100MB
+
+  # 数据源: 本地 MySQL 8，库 k12_ai_tutor（执行 k12_ai_tutor.sql 初始化）
+  datasource:
+    url: jdbc:mysql://localhost:3306/k12_ai_tutor?useUnicode=true&characterEncoding=utf-8&serverTimezone=GMT%2B8&useSSL=false&allowPublicKeyRetrieval=true
+    username: root
+    password: ${DB_PASSWORD:root}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+# ---------------------------------------------------------------------
+# 服务端口
+# ---------------------------------------------------------------------
+server:
+  port: 8080
+  servlet:
+    context-path: /
+
+# ---------------------------------------------------------------------
+# MyBatis 配置：下划线自动转驼峰（explain_text -> explainText 等）
+# ---------------------------------------------------------------------
+mybatis:
+  mapper-locations: classpath:mapper/*.xml
+  type-aliases-package: com.edu.k12tutor.entity
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+# ---------------------------------------------------------------------
+# 文件上传目录: /api/resource/upload 存放位置
+# 静态映射: /static/material/** -> 该目录（见 WebMvcConfig）
+# ---------------------------------------------------------------------
+file:
+  upload-dir: D:/aproject/k12-ai-tutor/data/resources/
+  url-prefix: /static/material/
+
+# ---------------------------------------------------------------------
+# Python 智能体地址配置（9 个 Flask 服务，端口 5001~5009）
+# 后端调用失败时自动降级为内置 mock 内容，保证无智能体也能演示
+# ---------------------------------------------------------------------
+agent:
+  # 5001 学生画像智能体 POST /api/study-profile/generate
+  study-profile:
+    base-url: http://localhost:5001
+  # 5002 资源规划智能体 POST /api/resource-planner/generate
+  resource-plan:
+    base-url: http://localhost:5002
+  # 5003 资源生成智能体 POST /api/resource-generator/generate
+  resource-generator:
+    base-url: http://localhost:5003
+  # 5004 智能辅导智能体 POST /api/tutor/chat
+  intelligent-tutor:
+    base-url: http://localhost:5004
+  # 5005 效果评估智能体 POST /api/effect-evaluation/generate
+  effect-evaluation:
+    base-url: http://localhost:5005
+  # 5006 绘本生成智能体 POST /api/storybook/generate
+  storybook-generator:
+    base-url: http://localhost:5006
+  # 5007 动画脚本智能体 POST /api/animation/generate
+  animation-generator:
+    base-url: http://localhost:5007
+  # 5008 游戏化出题智能体 POST /api/game-quiz/generate
+  game-quiz-generator:
+    base-url: http://localhost:5008
+  # 5009 语音清洗智能体 POST /api/voice-clean/clean
+  voice-cleaner:
+    base-url: http://localhost:5009
+  # 5000 知识库检索智能体: /kb/upload + /agent/knowledge/query
+  knowledge-search:
+    base-url: http://localhost:5000
+  # 5010 内容安全审核智能体: 审核失败时后端会阻断内容，不允许降级放行
+  content-check:
+    base-url: http://localhost:5010
+  # HTTP 超时（毫秒）: 连接 / 读取
+  connect-timeout-ms: 3000
+  # 绘本智能体会并发等待 Doubao-Seedream 关键页插画，预留充足生成时间。
+  read-timeout-ms: 180000
+
+# ---------------------------------------------------------------------
+# 千问/CosyVoice 在线语音合成；调用失败时由前端自动回退浏览器 TTS。
+# API Key 只保存在后端配置中，不下发到浏览器。
+# ---------------------------------------------------------------------
+dashscope:
+  tts:
+    enabled: true
+    api-key: ${DEEPSEEK_API_KEY:}
+    cosyvoice-endpoint: wss://dashscope.aliyuncs.com/api-ws/v1/inference
+    qwen-realtime-endpoint: wss://dashscope.aliyuncs.com/api-ws/v1/realtime
+    websocket-connect-timeout-seconds: 20
+    synthesis-timeout-seconds: 180
+    cache-ttl-seconds: 1800
+    cache-max-entries: 256
+    cosyvoice-sample-rate: 22050
+    qwen-sample-rate: 24000
+    # 引导页固定文案音频持久化缓存，服务重启后仍可直接复用。
+    persistent-guide-cache-enabled: true
+    persistent-guide-cache-dir: ${K12_TTS_GUIDE_CACHE_DIR:D:/aproject/k12-ai-tutor/data/tts-cache/profile-onboarding}
+    # 1 小学低年级，2 小学高年级，3 初中，4 高中。
+    stages:
+      1:
+        model: cosyvoice-v3-flash
+        voice: longhuhu_v3
+      2:
+        model: cosyvoice-v3-flash
+        voice: longjielidou_v3
+      3:
+        model: qwen3-tts-flash-realtime
+        voice: Ono Anna
+      4:
+        model: qwen3-tts-flash-realtime
+        voice: Lenn
+
+# ---------------------------------------------------------------------
+# 日志配置
+# ---------------------------------------------------------------------
+logging:
+  level:
+    root: INFO
+    com.edu.k12tutor: DEBUG
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n"

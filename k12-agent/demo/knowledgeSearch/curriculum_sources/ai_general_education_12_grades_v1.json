@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ai-general-grade-01", "stage": 1, "subject": "人工智能通识", "textbook": "通识课程", "grade_range": "一年级", "unit": "一年级人工智能通识", "chapter": "必学与拓展章节", "title": "一年级：感知身边的人工智能", "knowledge_points": ["认识身边的智能物", "智能设备怎样感知", "与AI助手友好对话", "个人信息保护", "校园智能发现", "智能绘本创作"], "difficulty": "入门", "content_type": "感知体验与安全", "content": "一年级从生活中的智能设备出发，体验声音、图像等输入和智能输出，学习清楚提问、核对回答与保护个人信息；必学后可开展校园智能发现和智能绘本创作。", "source_title": "浙江省中小学人工智能通识教育指导意见", "source_section": "小学阶段：感知、体验、创造", "source_page": "小学低年级相关要求", "source_url": "", "source_version": "指导意见", "review_status": "reviewed", "reviewed_at": "2026-08-22"
+  },
+  {
+    "id": "ai-general-grade-02", "stage": 1, "subject": "人工智能通识", "textbook": "通识课程", "grade_range": "二年级", "unit": "二年级人工智能通识", "chapter": "必学与拓展章节", "title": "二年级：体验数据、分类与智能生活", "knowledge_points": ["AI帮助生活", "声音图像与文字", "简单分类", "网络文明与安全", "智慧家庭体验", "设计智能小帮手"], "difficulty": "入门", "content_type": "体验创造与安全", "content": "二年级认识文字、图像和声音等数据，按特征完成简单分类，理解智能工具由人选择和监督，并在必学后设计智慧家庭体验或智能小帮手。", "source_title": "浙江省中小学人工智能通识教育指导意见", "source_section": "小学阶段：感知、体验、创造", "source_page": "小学低年级相关要求", "source_url": "", "source_version": "指导意见", "review_status": "reviewed", "reviewed_at": "2026-08-22"
+  },
+  {
+    "id": "ai-general-grade-03", "stage": 1, "subject": "人工智能通识", "textbook": "通识课程", "grade_range": "三年级", "unit": "三年级人工智能通识", "chapter": "必学与拓展章节", "title": "三年级：认识数据、算法与生成内容", "knowledge_points": ["人工智能与信息社会", "数据", "规则与算法", "生成内容辨别", "校园数据观察", "图形化智能问答"], "difficulty": "基础", "content_type": "知识启蒙与创造", "content": "三年级认识数据类型和有限步骤，使用顺序与条件规则表达解决问题的方法，学会核验AI生成内容；必学后可开展校园数据观察和图形化智能问答。", "source_title": "浙江省中小学人工智能通识教育指导意见", "source_section": "小学阶段与信息科技课程衔接", "source_page": "小学相关要求", "source_url": "", "source_version": "指导意见", "review_status": "reviewed", "reviewed_at": "2026-08-22"
+  },
+  {
+    "id": "ai-general-grade-04", "stage": 2, "subject": "人工智能通识", "textbook": "通识课程", "grade_range": "四年级", "unit": "四年级人工智能通识", "chapter": "必学与拓展章节", "title": "四年级：识别、数据与流程图", "knowledge_points": ["模式识别", "数据收集整理", "算法与流程图", "AI使用规范", "智慧校园调查", "图形化智能分类"], "difficulty": "基础", "content_type": "理解应用与创造", "content": "四年级理解人脸、语音和图像识别的基本过程，规范收集整理数据，用流程图表达顺序和分支算法，遵守授权、版权与人工复核要求。", "source_title": "浙江省中小学人工智能通识教育指导意见", "source_section": "小学阶段：感知、体验、创造", "source_page": "小学高年级相关要求", "source_url": "", "source_version": "指导意见", "review_status": "reviewed", "reviewed_at": "2026-08-22"
+  },
+  {
+    "id": "ai-general-grade-05", "stage": 2, "subject": "人工智能通识", "textbook": "通识课程", "grade_range": "五年级", "unit": "五年级人工智能通识", "chapter": "必学与拓展章节", "title": "五年级：机器学习、标签与公平", "knowledge_points": ["人工智能发展应用", "训练数据与标签", "机器学习体验", "隐私与算法偏见", "AI与传统文化", "简单分类模型"], "difficulty": "基础", "content_type": "机器学习体验与伦理", "content": "五年级从样例、特征和标签理解机器学习训练与测试，认识数据质量、隐私和偏见问题；必学后可结合传统文化训练并测试简单分类模型。", "source_title": "浙江省中小学人工智能通识教育指导意见", "source_section": "小学阶段：感知、体验、创造", "source_page": "小学高年级相关要求", "source_url": "", "source_version": "指导意见", "review_status": "reviewed", "reviewed_at": "2026-08-22"
+  },
+  {
+    "id": "ai-general-grade-06", "stage": 2, "subject": "人工智能通识", "textbook": "通识课程", "grade_range": "六年级", "unit": "六年级人工智能通识", "chapter": "必学与拓展章节", "title": "六年级：智能系统与生成式人工智能", "knowledge_points": ["智能系统工作过程", "模型训练测试", "生成式人工智能", "负责任使用", "AI社区服务", "智能创作作品展"], "difficulty": "基础", "content_type": "系统理解与负责任创造", "content": "六年级分析智能系统的输入、处理、输出和反馈，体验模型训练测试与多模态生成，重视事实核验、版权署名和深度伪造识别。", "source_title": "浙江省中小学人工智能通识教育指导意见", "source_section": "小学阶段：感知、体验、创造", "source_page": "小学高年级相关要求", "source_url": "", "source_version": "指导意见", "review_status": "reviewed", "reviewed_at": "2026-08-22"
+  },
+  {
+    "id": "ai-general-grade-07", "stage": 3, "subject": "人工智能通识", "textbook": "通识课程", "grade_range": "七年级", "unit": "七年级人工智能通识", "chapter": "必学与拓展章节", "title": "七年级：人工智能系统与Python数据", "knowledge_points": ["人工智能系统要素", "数据规则算法", "Python认识AI数据", "安全隐私版权", "智能传感观察", "Python分类与可视化"], "difficulty": "进阶", "content_type": "理解应用与完整代码实验", "content": "七年级理解数据、算法、模型、算力和人类监督，运行系统提供的完整Python代码，阅读数据结构并调整参数观察结果，不要求独立完成核心程序。", "source_title": "浙江省中小学人工智能通识教育指导意见", "source_section": "初中阶段：理解、应用、协同", "source_page": "初中相关要求", "source_url": "", "source_version": "指导意见", "review_status": "reviewed", "reviewed_at": "2026-08-22"
+  },
+  {
+    "id": "ai-general-grade-08", "stage": 3, "subject": "人工智能通识", "textbook": "通识课程", "grade_range": "八年级", "unit": "八年级人工智能通识", "chapter": "必学与拓展章节", "title": "八年级：机器学习、识别与Python调试", "knowledge_points": ["机器学习流程", "视觉与语音识别", "Python调用与调试", "可信人工智能", "智慧城市分析", "Python分类实验"], "difficulty": "进阶", "content_type": "理解应用与完整代码调试", "content": "八年级理解机器学习流程、视觉和语音识别，运行并调试完整Python示例，修改参数比较实验结果，同时评价数据偏差、公平性和人工复核机制。", "source_title": "浙江省中小学人工智能通识教育指导意见", "source_section": "初中阶段：理解、应用、协同", "source_page": "初中相关要求", "source_url": "", "source_version": "指导意见", "review_status": "reviewed", "reviewed_at": "2026-08-22"
+  },
+  {
+    "id": "ai-general-grade-09", "stage": 3, "subject": "人工智能通识", "textbook": "通识课程", "grade_range": "九年级", "unit": "九年级人工智能通识", "chapter": "必学与拓展章节", "title": "九年级：AI项目与部分Python编程", "knowledge_points": ["项目问题定义", "数据质量与评估", "Python修改补全", "伦理法律社会影响", "AI学科研究", "Python小型AI项目"], "difficulty": "进阶", "content_type": "项目学习与部分代码实现", "content": "九年级围绕真实需求定义项目目标和成功标准，清洗数据并分析误判，在完整示例基础上补全或修改部分Python核心步骤，完成测试与项目反思。", "source_title": "浙江省中小学人工智能通识教育指导意见", "source_section": "初中阶段及九年级灵活实施建议", "source_page": "初中相关要求", "source_url": "", "source_version": "指导意见", "review_status": "reviewed", "reviewed_at": "2026-08-22"
+  },
+  {
+    "id": "ai-general-grade-10", "stage": 4, "subject": "人工智能通识", "textbook": "通识课程", "grade_range": "高一年级", "unit": "高一人工智能通识", "chapter": "必学与拓展章节", "title": "高一：人工智能初步与系统工作流", "knowledge_points": ["人工智能概念发展", "数据算法机器学习", "Python系统工作流", "感知语言智能与伦理", "应用调研", "校园智能服务原型"], "difficulty": "提高", "content_type": "人工智能初步与项目框架", "content": "高一参考选择性必修人工智能初步，探究数据、算法、机器学习、视觉和自然语言处理；编程任务仅提供目录、接口、数据和测试框架，由学生实现核心代码。", "source_title": "浙江省中小学人工智能通识教育指导意见；普通高中信息技术课程标准", "source_section": "高中阶段：探究、创新、融通；选择性必修人工智能初步", "source_page": "高中相关要求", "source_url": "", "source_version": "指导意见/2020修订", "review_status": "reviewed", "reviewed_at": "2026-08-22"
+  },
+  {
+    "id": "ai-general-grade-11", "stage": 4, "subject": "人工智能通识", "textbook": "通识课程", "grade_range": "高二年级", "unit": "高二人工智能通识", "chapter": "必学与拓展章节", "title": "高二：深度学习、大模型与智能体", "knowledge_points": ["神经网络深度学习", "无监督与强化学习", "Python大模型与智能体", "幻觉偏见模型安全", "多模态AI", "多模态学习助手"], "difficulty": "提高", "content_type": "原理探究与项目框架", "content": "高二探究神经网络、无监督学习、强化学习、大语言模型和智能体，分析幻觉、偏见与安全；项目仅提供框架、接口与评测要求，学生实现核心功能。", "source_title": "浙江省中小学人工智能通识教育指导意见；普通高中信息技术课程标准", "source_section": "高中阶段：探究、创新、融通；选择性必修人工智能初步", "source_page": "高中相关要求", "source_url": "", "source_version": "指导意见/2020修订", "review_status": "reviewed", "reviewed_at": "2026-08-22"
+  },
+  {
+    "id": "ai-general-grade-12", "stage": 4, "subject": "人工智能通识", "textbook": "通识课程", "grade_range": "高三年级", "unit": "高三人工智能通识", "chapter": "必学与拓展章节", "title": "高三：可靠AI、治理与综合项目", "knowledge_points": ["发展趋势与可靠性", "Python系统设计测试部署", "AI治理社会责任", "Python综合项目", "创新课题研究", "可评测AI应用原型"], "difficulty": "提高", "content_type": "综合项目与治理", "content": "高三围绕可靠性、系统架构、测试部署和人工智能治理开展综合项目，建立评价基线和风险机制，独立实现核心代码并完成评测、迭代和答辩。", "source_title": "浙江省中小学人工智能通识教育指导意见；普通高中信息技术课程标准", "source_section": "高中阶段：探究、创新、融通；选择性必修人工智能初步", "source_page": "高中相关要求", "source_url": "", "source_version": "指导意见/2020修订", "review_status": "reviewed", "reviewed_at": "2026-08-22"
+  }
+]

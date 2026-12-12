@@ -1,0 +1,92 @@
+T=2π√(L/g)
+T=2π√(m/k)
+v=fλ=λ/T
+T=2π√(LC),f=1/(2π√(LC))
+λ=c/f=cT
+p=mv I=Ft
+Ft=mv2-mv1
+v1'=((m1-m2) v1+2m2v2)/(m1+m2)
+v2'=((m2-m1) v2+2m1v1)/(m1+m2)
+v=(m1v1+m2v2)/(m1+m2)
+E=F/q
+E=kQ/r²
+E=U/d
+F=qE
+F=kq1q2/r²
+U12=W12/q=φ1-φ2
+φ=Ep/q
+W=qEd
+WAB=qUAB
+C=Q/U
+C=εrS/(4πkd)
+vt=v0+at
+x=v0t+1/2at²
+vt²-v0²=2ax
+x2-x1=aT²
+v (t/2)=(v0+vt)/2
+v (x/2)=√((v0²+vt²)/2)
+v=gt
+t=2v0/g
+H=v0²/(2g)
+vx=v0,vy=gt
+x=v0t,y=1/2gt²
+y=g/(2v0²) x²
+vx=v0cosα
+vy=v0sinα-gt
+x=v0cosα・t
+y=v0sinα・t-1/2gt²
+T=t+273K
+p1V1=p2V2
+p1/T1=p2/T2
+V1/T1=V2/T2
+p1V1/T1=p2V2/T2
+ΔU=W+Q
+η=Q1/Q×100%
+I=q/t
+R=R1+R2+R3
+1/R=1/R1+1/R2+1/R3
+E=nE,r 总 = nr
+U=E-Ir
+I=E/(R+r) 或 I=U/R
+W=UIt
+Q=I²Rt
+P=UI,PR=I²R
+a=F/m
+a=Δv/Δt
+a=Δx/T²
+a=v²/r=ω²r
+a=-k/m x
+F=ma
+F1=-F2
+mgh1+1/2mv1²=mgh2+1/2mv2²
+m1v1+m2v2=m1v1'+m2v2'
+Ft=Δp
+WF=E2-E1=ΔE
+B=F/(IL)
+B=Φ/S
+F=BILsinθ
+F=qvB (v⊥B)
+r=mv/(Bq)
+T=2πm/(Bq)
+E=nΔΦ/Δt
+E=BLvsinθ
+E=BωL²/2
+E=nBSωsinωt
+Em=nBSω
+E=nBSω/√2
+E'=nBSωsinωt
+U1/U2=n1/n2
+f1=f2
+I1/I2=n2/n1
+n12=sinθ1/sinθ2
+n=sini/sinr=c/v
+sinC=1/n
+E=hν
+p=h/λ
+λ=v/f
+Δx=Lλ/d
+hν=W0+1/2mv²
+En=E1/n²;E1=-13.6eV (n=1、2、3…)
+rn=n²r1
+N=n (n-1)/2
+E=mc²

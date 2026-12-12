@@ -1,0 +1,34 @@
+# ===== 密钥与本地配置（严禁提交）=====
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.secret
+
+# ===== 数据与上传文件 =====
+data/
+uploads/
+vector_db/
+test-artifacts/
+k12-agent/demo/knowledgeSearch/uploads/
+*.sql
+!k12_ai_tutor_schema.sql
+
+# ===== 构建产物与依赖 =====
+node_modules/
+dist/
+target/
+build/
+*.log
+npm-debug.log*
+
+# ===== IDE 与系统 =====
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.venv/

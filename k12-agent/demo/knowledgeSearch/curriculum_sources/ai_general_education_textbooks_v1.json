@@ -1,0 +1,38 @@
+[
+  {
+    "record_type": "textbook_profile",
+    "id": "ai-textbook-zhejiang-series",
+    "edition": "浙教版",
+    "source_title": "浙江教育出版社《人工智能》系列：王万良教授领衔",
+    "source_section": "人工智能通识课程版本适配摘要",
+    "source_url": "",
+    "source_version": "用户提供书目；待授权章节资料补充",
+    "review_status": "catalogued",
+    "reviewed_at": "2026-09-03",
+    "content": "该来源用于绑定浙教版人工智能通识课程的年级、章节和知识点范围。当前仅登记书目信息与课程框架适配关系，教材原文、页码、例题和插图须在取得合法授权后再整理入库。"
+  },
+  {
+    "record_type": "textbook_profile",
+    "id": "ai-textbook-jiangsu-general-education",
+    "edition": "苏科版",
+    "source_title": "江苏省教育科学研究院联合江苏凤凰教育出版社《中小学人工智能通识教育》",
+    "source_section": "人工智能通识课程版本适配摘要",
+    "source_url": "",
+    "source_version": "用户提供书目；待授权章节资料补充",
+    "review_status": "catalogued",
+    "reviewed_at": "2026-09-03",
+    "content": "该来源用于绑定苏科版人工智能通识课程的年级、章节和知识点范围。当前仅登记书目信息与课程框架适配关系，教材原文、页码、例题和插图须在取得合法授权后再整理入库。"
+  },
+  {
+    "record_type": "textbook_profile",
+    "id": "ai-textbook-peoples-education-handout",
+    "edition": "人教版",
+    "source_title": "《人工智能通识教育讲义》",
+    "source_section": "人工智能通识课程版本适配摘要",
+    "source_url": "",
+    "source_version": "用户提供书目；待授权章节资料补充",
+    "review_status": "catalogued",
+    "reviewed_at": "2026-09-03",
+    "content": "该来源用于绑定人教版人工智能通识课程的年级、章节和知识点范围。当前仅登记书目信息与课程框架适配关系，讲义原文、页码、例题和插图须在取得合法授权后再整理入库。"
+  }
+]

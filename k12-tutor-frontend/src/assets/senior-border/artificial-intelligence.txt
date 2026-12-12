@@ -1,0 +1,55 @@
+D_train = {(x_i, y_i)}_(i=1)^N
+x_i = input features; y_i = target label
+y_hat_i = f_theta(x_i)
+theta_star = argmin_theta L(theta)
+L(theta) = (1/N) sum_(i=1)^N (y_i - y_hat_i)^2
+theta <- theta - eta * grad_theta L(theta)
+P(y|x; theta) = softmax(z)_y
+CrossEntropy = -sum_y p(y) * log q(y)
+Accuracy = correct / total
+Precision = TP / (TP + FP)
+Recall = TP / (TP + FN)
+F1 = 2 * Precision * Recall / (Precision + Recall)
+Train : Validation : Test = 7 : 2 : 1
+confidence(x) < tau -> ask_human()
+X_train = [x_1, x_2, ..., x_N]^T
+Y_train = [y_1, y_2, ..., y_N]^T
+x_scaled = (x - mean(x)) / std(x)
+z = W * x + b
+sigma(z) = 1 / (1 + exp(-z))
+ReLU(z) = max(0, z)
+tanh(z) = (exp(z) - exp(-z)) / (exp(z) + exp(-z))
+softmax(z_i) = exp(z_i) / sum_j exp(z_j)
+MSE = (1/N) sum_(i=1)^N (y_i - y_hat_i)^2
+MAE = (1/N) sum_(i=1)^N |y_i - y_hat_i|
+RMSE = sqrt(MSE)
+BinaryCE = -[y log(p) + (1-y) log(1-p)]
+L_total = L_data + lambda * ||theta||_2^2
+L1(theta) = sum_j |theta_j|
+L2(theta) = sum_j theta_j^2
+grad_W L = partial(L) / partial(W)
+grad_b L = partial(L) / partial(b)
+W <- W - eta * grad_W L
+b <- b - eta * grad_b L
+epoch = one full pass over D_train
+batch_loss = (1/B) sum_(i=1)^B L_i
+argmax_y P(y|x; theta) = predicted class
+TPR = TP / (TP + FN)
+FPR = FP / (FP + TN)
+Specificity = TN / (TN + FP)
+ConfusionMatrix = [[TN, FP], [FN, TP]]
+R_squared = 1 - SSE / SST
+SSE = sum_i (y_i - y_hat_i)^2
+SST = sum_i (y_i - y_bar)^2
+cosine(a, b) = (a dot b) / (||a|| * ||b||)
+distance(x, c) = sqrt(sum_j (x_j - c_j)^2)
+KMeans: c_k <- mean({x_i : label_i = k})
+PCA: Z = X * W_k
+attention(Q, K, V) = softmax(QK^T / sqrt(d_k)) * V
+convolution(I, K) = sum_(m,n) I(x-m, y-n) * K(m,n)
+E[y|x] = sum_y y * P(y|x)
+Bias(theta) = E[y_hat] - y
+Var(y_hat) = E[(y_hat - E[y_hat])^2]
+generalization = performance on D_test
+data_quality = completeness + accuracy + consistency
+human_in_loop = model_suggestion + human_decision

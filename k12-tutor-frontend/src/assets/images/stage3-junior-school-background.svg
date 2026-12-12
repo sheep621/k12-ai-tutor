@@ -1,0 +1,210 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pageGradient" x1="0" y1="0" x2="1920" y2="1080" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F7FFF7"/>
+      <stop offset="0.48" stop-color="#ECF8EF"/>
+      <stop offset="1" stop-color="#E2F3EA"/>
+    </linearGradient>
+    <radialGradient id="windowGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1460 200) rotate(130) scale(600 340)">
+      <stop stop-color="#FFF5C8" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#FFF5C8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="paperTexture">
+      <feTurbulence type="fractalNoise" baseFrequency="0.78" numOctaves="3" seed="8"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 0.032"/></feComponentTransfer>
+    </filter>
+    <filter id="sketchRough">
+      <feTurbulence type="turbulence" baseFrequency="0.03" numOctaves="2" seed="3" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <style>
+      .gLine { stroke:#52C41A; stroke-width:3.8; stroke-linecap:round; stroke-linejoin:round; opacity:0.28; fill:none; }
+      .gLine2 { stroke:#52C41A; stroke-width:2.4; stroke-linecap:round; stroke-linejoin:round; opacity:0.18; fill:none; }
+      .gLine3 { stroke:#52C41A; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; opacity:0.12; fill:none; }
+      .gFill { fill:#D9F7BE; opacity:0.14; }
+      .gFill2 { fill:#B7EB8F; opacity:0.10; }
+      .wLine { stroke:#E8A84C; stroke-width:2.6; stroke-linecap:round; stroke-linejoin:round; opacity:0.16; fill:none; }
+      .wFill { fill:#FFE7BA; opacity:0.14; }
+      .bLine { stroke:#7B9CDB; stroke-width:2.4; stroke-linecap:round; stroke-linejoin:round; opacity:0.12; fill:none; }
+      .bFill { fill:#D6E4FF; opacity:0.10; }
+      .chalk { stroke:#F5F5F5; stroke-width:2.8; stroke-linecap:round; stroke-linejoin:round; opacity:0.35; fill:none; }
+      .chalk2 { stroke:#F5F5F5; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; opacity:0.22; fill:none; }
+      .dot { fill:#52C41A; opacity:0.10; }
+    </style>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#pageGradient)"/>
+  <rect width="1920" height="1080" fill="url(#windowGlow)"/>
+  <rect width="1920" height="1080" filter="url(#paperTexture)" opacity="0.32"/>
+
+  <!-- ====== 教室墙壁 ====== -->
+  <path class="gLine2" d="M0 690 C320 658 680 648 1040 660 C1380 670 1660 678 1920 684"/>
+  <path class="gLine2" d="M0 910 C420 860 1120 854 1700 906 L1920 912"/>
+
+  <!-- ====== 大黑板 ====== -->
+  <g transform="translate(560 110) rotate(-1.2)" filter="url(#sketchRough)">
+    <rect x="0" y="0" width="800" height="290" rx="8" class="gFill"/>
+    <path class="gLine" d="M10 12 C240 -5 540 -2 790 14"/>
+    <path class="gLine" d="M12 14 C2 62 2 142 10 230 C6 264 8 278 12 286"/>
+    <path class="gLine" d="M788 16 C798 70 796 146 790 228 C794 262 792 280 788 286"/>
+    <path class="gLine" d="M14 284 C230 300 520 302 786 284"/>
+    <!-- chalkboard writing -->
+    <path class="chalk" d="M80 92 C110 78 142 82 168 96"/>
+    <path class="chalk" d="M82 134 C124 118 168 120 198 136"/>
+    <path class="chalk2" d="M86 172 C128 160 170 162 208 178"/>
+    <path class="chalk" d="M380 88 C422 74 462 78 502 94"/>
+    <path class="chalk2" d="M382 118 C420 108 456 108 484 120"/>
+    <path class="chalk2" d="M384 152 L432 152 M466 152 L508 152"/>
+    <path class="chalk" d="M84 230 C152 212 232 214 310 234"/>
+    <path class="chalk2" d="M330 232 L378 232 M410 232 L470 232"/>
+    <!-- chalk tray -->
+    <path class="gLine" d="M24 296 C260 310 540 308 776 294"/>
+    <path class="wLine" d="M98 300 L118 300 M188 302 L204 302 M312 300 L330 300"/>
+  </g>
+
+  <!-- ====== 窗户 + 窗帘 ====== -->
+  <g transform="translate(1380 108) rotate(2.5)" filter="url(#sketchRough)">
+    <rect x="18" y="24" width="272" height="252" rx="6" class="wFill"/>
+    <path class="wLine" d="M18 24 C82 16 208 17 290 26"/>
+    <path class="wLine" d="M18 26 C16 88 14 192 18 276"/>
+    <path class="wLine" d="M290 28 C292 92 292 196 290 276"/>
+    <path class="wLine" d="M20 274 C98 282 206 280 288 272"/>
+    <path class="gLine2" d="M153 26 C152 122 152 182 154 274"/>
+    <path class="gLine2" d="M22 152 C98 142 204 143 286 152"/>
+    <path class="wLine" d="M0 22 C22 78 20 168 2 266"/>
+    <path class="wLine" d="M306 26 C286 86 288 172 306 268"/>
+    <!-- outside tree branches -->
+    <path class="gLine3" d="M46 88 C54 68 66 56 82 52"/>
+    <path class="gLine3" d="M50 96 C62 80 76 72 88 72"/>
+  </g>
+
+  <!-- ====== 讲台 ====== -->
+  <g transform="translate(760 440) rotate(0.6)" filter="url(#sketchRough)">
+    <path class="wFill" d="M22 52 H436 L412 168 H44 Z"/>
+    <path class="gLine" d="M22 52 C148 42 298 44 436 52"/>
+    <path class="gLine" d="M22 52 C24 90 30 134 44 168"/>
+    <path class="gLine" d="M436 52 C432 90 426 134 412 168"/>
+    <path class="gLine" d="M44 168 C158 182 294 180 412 168"/>
+    <path class="gLine2" d="M84 80 C172 70 282 72 370 82"/>
+    <path class="gLine2" d="M98 118 C186 108 278 110 358 120"/>
+    <path class="bLine" d="M76 168 L62 226"/>
+    <path class="bLine" d="M388 166 L404 224"/>
+  </g>
+
+  <!-- ====== 三张课桌 ====== -->
+  <g transform="translate(180 620) rotate(-3.5)" filter="url(#sketchRough)">
+    <rect x="10" y="36" width="300" height="112" rx="6" class="gFill2"/>
+    <path class="gLine" d="M12 38 C94 28 200 30 298 38"/>
+    <path class="gLine" d="M12 38 L34 148 C108 160 206 158 278 148 L298 38"/>
+    <path class="gLine2" d="M52 68 C118 58 186 60 248 70"/>
+    <path class="gLine2" d="M56 99 C124 89 190 91 246 101"/>
+    <path class="bLine" d="M50 148 L36 206"/>
+    <path class="bLine" d="M258 146 L272 204"/>
+    <!-- notebook on desk -->
+    <path class="wLine" d="M96 72 L168 84 L156 120 L88 108 Z"/>
+    <path class="gLine3" d="M100 84 L156 90 M98 96 L154 102 M96 108 L150 114"/>
+  </g>
+  <g transform="translate(640 710) rotate(2.2)" filter="url(#sketchRough)">
+    <rect x="10" y="36" width="320" height="116" rx="6" class="gFill2"/>
+    <path class="gLine" d="M12 38 C104 26 224 28 318 38"/>
+    <path class="gLine" d="M12 38 L34 152 C118 164 222 162 304 152 L318 38"/>
+    <path class="gLine2" d="M56 72 C138 62 230 64 274 74"/>
+    <path class="gLine2" d="M60 102 C146 92 234 94 278 104"/>
+    <path class="bLine" d="M54 152 L38 212"/>
+    <path class="bLine" d="M276 150 L292 210"/>
+    <!-- pencil on desk -->
+    <path class="wLine" d="M128 82 L184 74"/>
+    <path class="gLine3" d="M134 80 L128 82"/>
+  </g>
+  <g transform="translate(1210 632) rotate(3.8)" filter="url(#sketchRough)">
+    <rect x="10" y="36" width="292" height="110" rx="6" class="gFill2"/>
+    <path class="gLine" d="M12 38 C88 28 196 30 292 38"/>
+    <path class="gLine" d="M12 38 L34 146 C106 158 198 156 274 146 L292 38"/>
+    <path class="gLine2" d="M52 68 C116 58 188 60 246 70"/>
+    <path class="gLine2" d="M54 97 C120 87 190 89 248 99"/>
+    <path class="bLine" d="M52 146 L36 204"/>
+    <path class="bLine" d="M258 144 L268 202"/>
+  </g>
+
+  <!-- ====== 书架 ====== -->
+  <g transform="translate(140 160) rotate(-4.5)" filter="url(#sketchRough)">
+    <rect x="16" y="24" width="268" height="230" rx="4" class="bFill"/>
+    <path class="gLine" d="M16 24 C86 14 212 16 284 26"/>
+    <path class="gLine" d="M18 26 C16 92 14 178 18 254"/>
+    <path class="gLine" d="M284 28 C286 94 286 176 282 254"/>
+    <path class="gLine2" d="M36 78 C108 68 198 70 268 80"/>
+    <path class="gLine2" d="M38 142 C110 132 202 134 264 144"/>
+    <path class="gLine2" d="M36 204 C108 196 196 197 264 206"/>
+    <!-- books on shelves -->
+    <path class="wLine" d="M58 56 L64 78 M82 52 L86 78 M106 54 L112 76 M136 50 L140 78"/>
+    <path class="bLine" d="M62 120 L68 142 M84 118 L88 140 M112 116 L118 140 M144 120 L148 142"/>
+    <path class="wLine" d="M56 184 L62 204 M80 180 L84 202 M108 182 L114 204 M138 184 L142 204 M168 180 L172 202"/>
+  </g>
+
+  <!-- ====== 书包 ====== -->
+  <g transform="translate(1320 690) rotate(-8)" filter="url(#sketchRough)">
+    <path class="wFill" d="M18 48 C56 22 104 18 154 24 L162 152 C110 168 54 164 12 148 Z"/>
+    <path class="wLine" d="M18 48 C56 24 104 20 154 26"/>
+    <path class="wLine" d="M154 26 L162 152 C110 166 54 162 12 148 L18 48"/>
+    <path class="gLine2" d="M42 76 C80 68 118 70 142 80"/>
+    <path class="bLine" d="M86 28 C90 52 88 68 86 82"/>
+  </g>
+
+  <!-- ====== 扫除用具 ====== -->
+  <g transform="translate(1620 640) rotate(6)" filter="url(#sketchRough)">
+    <path class="wLine" d="M16 72 L48 18 L62 22 L30 82 Z"/>
+    <path class="gLine2" d="M32 80 L26 142"/>
+    <path class="gLine2" d="M68 58 L62 136"/>
+  </g>
+
+  <!-- ====== 墙上挂钟 ====== -->
+  <g transform="translate(420 210) rotate(-2)" filter="url(#sketchRough)">
+    <circle cx="52" cy="52" r="44" class="gFill2"/>
+    <circle cx="52" cy="52" r="42" class="gLine2"/>
+    <circle cx="52" cy="52" r="38" class="gLine3"/>
+    <path class="gLine" d="M52 52 L52 28"/>
+    <path class="gLine2" d="M52 52 L66 62"/>
+    <circle cx="52" cy="52" r="4" class="gFill"/>
+  </g>
+
+  <!-- ====== 装饰元素 ====== -->
+  <!-- 花盆 -->
+  <g transform="translate(1640 520) rotate(-6)" filter="url(#sketchRough)">
+    <path class="wFill" d="M16 42 L52 12 L74 14 L58 58 Z"/>
+    <path class="wLine" d="M18 44 C36 26 44 16 52 14 L74 16 C66 30 64 42 58 58"/>
+    <path class="gLine2" d="M32 20 C38 10 46 6 54 6"/>
+    <path class="gLine3" d="M26 26 C30 18 38 12 48 10"/>
+  </g>
+
+  <!-- 铅笔筒 -->
+  <g transform="translate(240 740) rotate(5)" filter="url(#sketchRough)">
+    <path class="gFill2" d="M10 22 L50 18 L48 74 L12 78 Z"/>
+    <path class="gLine" d="M12 24 L48 20 L46 72 L14 76 Z"/>
+    <path class="wLine" d="M24 22 L22 8 M32 20 L30 4 M38 18 L40 2"/>
+    <path class="bLine" d="M28 20 L30 2"/>
+  </g>
+
+  <!-- 地面纹理点 -->
+  <g opacity="0.65">
+    <circle cx="160" cy="800" r="4" class="dot"/>
+    <circle cx="320" cy="860" r="3" class="dot"/>
+    <circle cx="520" cy="780" r="5" class="dot"/>
+    <circle cx="780" cy="840" r="4" class="dot"/>
+    <circle cx="960" cy="810" r="3" class="dot"/>
+    <circle cx="1120" cy="870" r="5" class="dot"/>
+    <circle cx="1400" cy="790" r="4" class="dot"/>
+    <circle cx="1580" cy="850" r="3" class="dot"/>
+    <circle cx="1720" cy="820" r="5" class="dot"/>
+    <circle cx="1840" cy="870" r="4" class="dot"/>
+    <circle cx="100" cy="940" r="3" class="dot"/>
+    <circle cx="440" cy="960" r="4" class="dot"/>
+    <circle cx="860" cy="940" r="5" class="dot"/>
+    <circle cx="1300" cy="960" r="3" class="dot"/>
+    <circle cx="1660" cy="950" r="4" class="dot"/>
+  </g>
+
+  <!-- 底部装饰线 -->
+  <path class="gLine2" d="M0 990 C340 970 880 968 1440 982 C1640 988 1800 985 1920 978"/>
+  <path class="gLine3" d="M120 1020 C480 1002 1020 1000 1600 1014 L1920 1010"/>
+</svg>
